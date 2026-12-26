@@ -1,0 +1,68 @@
+cache_time_seconds: 20
+cleanup_interval_minutes: 5
+dynamic_placeholder: true
+preview_placeholder: true
+resolve_external_placeholders: true
+
+custom:
+  enabled: true
+  require_permission: true
+  override_styles: true
+  default_colors:
+    - '#38BDF8'
+    - '#818CF8'
+  max_colors: 3
+
+luckperms:
+  enabled: true
+  include_inherited: true
+
+styles:
+- id: default
+  label: Авантюрист
+  permission: ''
+  luckperms_group: ''
+  weight: 0
+  format: '<#F8FAFC>%player_name%</#F8FAFC>'
+  prefix: ''
+  suffix: ''
+- id: adventurer
+  label: Искатель приключений
+  permission: auranick.style.adventurer
+  luckperms_group: ''
+  weight: 10
+  format: '<gradient:#34D399:#A7F3D0>%player_name%</gradient>'
+  prefix: ''
+  suffix: ''
+- id: vip
+  label: VIP
+  permission: auranick.style.vip
+  luckperms_group: ''
+  weight: 20
+  format: '<gradient:#38BDF8:#818CF8><b>%player_name%</b></gradient>'
+  prefix: ''
+  suffix: ''
+- id: premium
+  label: Премиум
+  permission: auranick.style.premium
+  luckperms_group: ''
+  weight: 30
+  format: '<gradient:#FBBF24:#FB923C>%player_name%</gradient>'
+  prefix: '<#FBBF24>✦ </#FBBF24>'
+  suffix: ''
+- id: legend
+  label: Легенда
+  permission: auranick.style.legend
+  luckperms_group: ''
+  weight: 40
+  format: '<gradient:#F472B6:#A78BFA:#60A5FA><b>%player_name%</b></gradient>'
+  prefix: ''
+  suffix: ''
+- id: owner
+  label: Основатель
+  permission: auranick.style.owner
+  luckperms_group: ''
+  weight: 100
+  format: '<gradient:#F87171:#FBBF24:#FDE047><b>%player_name%</b></gradient>'
+  prefix: '<b><#FBBF24>♛ </#FBBF24></b>'
+  suffix: ''

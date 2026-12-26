@@ -1,0 +1,30 @@
+name: AuraNick
+version: '${version}'
+main: ru.auracode.expansion.auranick.AuraNickPlugin
+api-version: '1.21'
+authors: [IgMacla]
+description: 'AuraNick — градиентные никнеймы, стили по правам и группам LuckPerms, личный градиент и админ-меню'
+softdepend: [PlaceholderAPI, LuckPerms, Vault]
+
+commands:
+  auranick:
+    description: 'Меню настройки градиентного никнейма'
+    usage: '/auranick [menu|styles|set|reset|help]'
+    aliases: [anick, nick]
+    permission: auranick.use
+  auranickadmin:
+    description: 'Администрирование AuraNick и групп LuckPerms'
+    usage: '/auranickadmin [menu|reload|styles|group|unbind|create]'
+    aliases: [anadmin, anickadmin]
+    permission: auranick.admin
+
+permissions:
+  auranick.use:
+    description: 'Доступ к меню /auranick'
+    default: true
+  auranick.custom:
+    description: 'Право настраивать свой градиентный ник в меню'
+    default: true
+  auranick.admin:
+    description: 'Админ-меню AuraNick и настройка групп LuckPerms'
+    default: op
