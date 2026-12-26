@@ -1,0 +1,100 @@
+[CENTER][SIZE=6][B]AuraNick[/B][/SIZE]
+[SIZE=4][COLOR=#38BDF8]Градиентные никнеймы для Paper 1.21.x[/COLOR][/SIZE]
+
+[IMG]https://raw.githubusercontent.com/igormaclakoff-dev/AuraNick/main/docs/chat.png[/IMG]
+
+[URL=https://github.com/igormaclakoff-dev/AuraNick/releases/tag/v1.1.0][B]Скачать AuraNick 1.1.0[/B][/URL] · [URL=https://github.com/igormaclakoff-dev/AuraNick]Исходный код на GitHub[/URL]
+[/CENTER]
+
+[HR][/HR]
+[B][COLOR=#38BDF8]Что умеет[/COLOR][/B]
+[LIST]
+[*][B]84 готовых градиента[/B] в 6 категориях: Неон, Природа, Закат, Космос, Океан, Классика.
+[*][B]Свой градиент[/B]: 2–3 цвета, HEX-ввод, жирный и курсив.
+[*][B]Стили по правам и группам LuckPerms[/B]: VIP, Премиум, Легенда, Основатель и другие.
+[*][B]Удобное меню[/B] [FONT=monospace]/auranick[/FONT]: каталог, предпросмотр ника, случайный градиент.
+[*][B]Админ-меню[/B] [FONT=monospace]/auranickadmin[/FONT]: редактирование стилей, привязка групп, reload.
+[*][B]PlaceholderAPI[/B]: [FONT=monospace]%auranick_format%[/FONT] и ещё десятки плейсхолдеров.
+[/LIST]
+
+[B][COLOR=#38BDF8]Установка[/COLOR][/B]
+[LIST=1]
+[*]Скачай [URL=https://github.com/igormaclakoff-dev/AuraNick/releases/download/v1.1.0/AuraNick-1.1.0.jar]AuraNick-1.1.0.jar[/URL] и закинь в [FONT=monospace]plugins/[/FONT].
+[*]Нужен [B]PlaceholderAPI[/B]. LuckPerms и Vault — по желанию.
+[*]Перезапусти сервер. Если раньше стоял [FONT=monospace]Expansion-AuraNick-1.0.0.jar[/FONT] — плагин сам его отключит и удалит.
+[/LIST]
+
+[B][COLOR=#38BDF8]Подключение к TAB[/COLOR][/B]
+В [FONT=monospace]plugins/TAB/groups.yml[/FONT]:
+[CODE]
+_DEFAULT_:
+  customtabname: "%auranick_format%"
+[/CODE]
+В [FONT=monospace]plugins/TAB/config.yml[/FONT] должно быть:
+[CODE]
+tablist-name-formatting:
+  enabled: true
+[/CODE]
+Затем [FONT=monospace]/tab reload[/FONT] или перезапуск сервера.
+
+[SPOILER="Важно для FlectonePulse"]
+Если стоит FlectonePulse — отключи его переопределение таб-листа:
+[CODE]
+# plugins/FlectonePulse/message.yml
+tab:
+  playerlistname:
+    enable: false
+[/CODE]
+[CODE]
+# plugins/FlectonePulse/integration.yml
+tab:
+  enable: true
+  disable-flectonepulse-playerlistname: true
+[/CODE]
+Затем [FONT=monospace]/flectonepulse reload[/FONT].
+[/SPOILER]
+
+[B][COLOR=#38BDF8]Подключение к чату[/COLOR][/B]
+[SPOILER="FlectonePulse"]
+В [FONT=monospace]localizations/ru_ru.yml[/FONT] и [FONT=monospace]en_us.yml[/FONT], секция [FONT=monospace]message.chat.types[/FONT], замени [FONT=monospace]<display_name>[/FONT] на [FONT=monospace]%auranick_format%[/FONT]:
+[CODE]
+# ru_ru.yml
+global: "%auranick_format% <world_prefix>»<fcolor:4> <style><message>"
+local: "%auranick_format%<fcolor:3> » <style><message>"
+[/CODE]
+[CODE]
+# en_us.yml
+global: "%auranick_format% <world_prefix>»<fcolor:4> <style><message> <translate>"
+local: "%auranick_format%<fcolor:3>: <style><message> <translate>"
+[/CODE]
+Затем [FONT=monospace]/flectonepulse reload[/FONT] или перезапуск.
+[/SPOILER]
+
+Для других чат-плагинов просто используй [FONT=monospace]%auranick_format%[/FONT] вместо ника в MiniMessage. Если нужен legacy-формат: [FONT=monospace]%auranick_format_legacy%[/FONT] или [FONT=monospace]%auranick_format_amp%[/FONT].
+
+[B][COLOR=#38BDF8]Команды[/COLOR][/B]
+[CODE]
+/auranick                  — меню профиля
+/auranick gradients        — каталог градиентов
+/auranick set #RRGGBB #RRGGBB [#RRGGBB] — свой градиент
+/auranick reset            — сбросить свой градиент
+/auranickadmin             — админ-меню
+/auranickadmin reload      — перечитать конфиг
+[/CODE]
+
+[B]Права:[/B] [FONT=monospace]auranick.use[/FONT], [FONT=monospace]auranick.custom[/FONT], [FONT=monospace]auranick.admin[/FONT].
+
+[B][COLOR=#38BDF8]Плейсхолдеры[/COLOR][/B]
+[CODE]
+%auranick_format%         — ник в MiniMessage (TAB, чат)
+%auranick_format_legacy%  — ник в §-формате
+%auranick_format_amp%     — ник в &-формате
+%auranick_format_clean%   — ник без цветов
+%auranick_style%          — ID активного стиля
+%auranick_style_label%    — название стиля
+%auranick_groups%         — группы LuckPerms
+%auranick_custom%         — включён ли свой градиент
+[/CODE]
+
+[HR][/HR]
+[URL=https://github.com/igormaclakoff-dev/AuraNick]GitHub[/URL] · [URL=https://github.com/igormaclakoff-dev/AuraNick/blob/main/README.md]README[/URL] · [URL=https://github.com/igormaclakoff-dev/AuraNick/releases/tag/v1.1.0]Релиз v1.1.0[/URL]
