@@ -1,5 +1,9 @@
 # AuraNick
 
+<p align="center">
+  <img src="docs/avatar.png" width="160" alt="AuraNick">
+</p>
+
 Плагин для **Paper 1.21.x** (Java 21): градиентные никнеймы, каталог из **84 готовых градиентов**, свой градиент, стили по правам и группам LuckPerms, админ-меню и расширение PlaceholderAPI `auranick`.
 
 ![AuraNick в чате](docs/chat.png)

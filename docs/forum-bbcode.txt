@@ -1,4 +1,6 @@
-[CENTER][SIZE=6][B]AuraNick[/B][/SIZE]
+[CENTER][IMG]https://raw.githubusercontent.com/igormaclakoff-dev/AuraNick/main/docs/avatar-small.png[/IMG]
+
+[SIZE=6][B]AuraNick[/B][/SIZE]
 [SIZE=4][COLOR=#38BDF8]Градиентные никнеймы для Paper 1.21.x[/COLOR][/SIZE]
 
 [IMG]https://raw.githubusercontent.com/igormaclakoff-dev/AuraNick/main/docs/chat.png[/IMG]
